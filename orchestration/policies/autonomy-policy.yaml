@@ -1,0 +1,30 @@
+version: 1
+default_mode: mixed
+external_side_effects_enabled: false
+autonomous_allowed:
+  - internal_research
+  - summarisation
+  - drafting
+  - classification
+  - local_tests_in_sandbox
+  - internal_report_generation
+approval_required:
+  - publish
+  - send_external_message
+  - purchase
+  - payment
+  - production_deployment
+  - destructive_data_change
+  - account_or_security_change
+  - share_personal_or_confidential_data_with_new_service
+approval_requirements:
+  exact_payload: true
+  exact_destination: true
+  expires: true
+  invalidate_on_material_change: true
+  audit_decision: true
+limits:
+  max_retries: 2
+  max_parallel_agents_initial: 3
+  max_task_runtime_minutes: 60
+  spend_limit_without_approval: 0

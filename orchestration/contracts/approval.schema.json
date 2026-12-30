@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ApprovalRequest",
+  "type": "object",
+  "required": [
+    "approval_id",
+    "task_id",
+    "action_type",
+    "payload_hash",
+    "destination",
+    "risk_level",
+    "expires_at",
+    "status"
+  ],
+  "properties": {
+    "approval_id": {
+      "type": "string"
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "action_type": {
+      "enum": [
+        "publish",
+        "send_message",
+        "purchase",
+        "payment",
+        "deploy",
+        "delete",
+        "account_change",
+        "data_share",
+        "other"
+      ]
+    },
+    "payload_hash": {
+      "type": "string"
+    },
+    "destination": {
+      "type": "string"
+    },
+    "risk_level": {
+      "enum": [
+        "medium",
+        "high",
+        "critical"
+      ]
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "approved",
+        "rejected",
+        "expired",
+        "revoked",
+        "executed",
+        "execution_failed"
+      ]
+    },
+    "approved_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "decision_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

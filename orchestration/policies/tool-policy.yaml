@@ -1,0 +1,22 @@
+version: 1
+defaults:
+  allow_unknown_tools: false
+  allow_shell: false
+  allow_network_egress: false
+  allow_write_access: false
+profiles:
+  research_read_only:
+    filesystem: read_only
+    browser: allowed
+    external_write: denied
+  content_drafting:
+    filesystem: workspace_only
+    external_write: denied
+  software_sandbox:
+    filesystem: isolated_worktree
+    shell: allowlisted_only
+    production_access: denied
+  publisher:
+    enabled: false
+    requires_approval_token: true
+    exact_payload_match: true

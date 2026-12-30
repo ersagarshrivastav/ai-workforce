@@ -1,0 +1,1 @@
+# Skill Catalog\n\nSkills are procedural playbooks loaded when relevant. They do not grant tools, credentials or authority. Keep skills focused, reusable and evidence-oriented. Each skill lives at `.agents/skills/<skill-name>/SKILL.md`.\n

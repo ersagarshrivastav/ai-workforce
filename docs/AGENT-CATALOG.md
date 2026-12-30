@@ -1,0 +1,1 @@
+# Agent Catalog\n\nThe `.agents/agents/` directory contains the initial specialist roles. Each file defines one role, reporting line, responsibilities, boundaries, required skills and handoff contract. Do not create more agents until a recurring workload justifies a separate context and permission boundary.\n

@@ -1,0 +1,1 @@
+# Workflow Catalog\n\nWorkflow Markdown files describe business process intent. They are specifications, not automatically scheduled runtime jobs. Implement scheduling, durable state, retries and approvals in the orchestration service before treating a workflow as autonomous.\n
