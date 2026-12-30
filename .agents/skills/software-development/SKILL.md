@@ -1,6 +1,7 @@
 ---
 name: software-development
-description: "Implement a small, testable software change."
+description: Implement a small, testable software change Use when implementing or
+  modifying software in an isolated, reviewable workspace.
 ---
 
 # Software Development

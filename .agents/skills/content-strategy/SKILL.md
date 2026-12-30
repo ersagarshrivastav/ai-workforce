@@ -1,6 +1,8 @@
 ---
 name: content-strategy
-description: "Create content plans aligned to audience, brand and business goals."
+description: Create content plans aligned to audience, brand and business goals Use
+  when defining audience, positioning, content pillars, formats, editorial priorities,
+  and distribution.
 ---
 
 # Content Strategy

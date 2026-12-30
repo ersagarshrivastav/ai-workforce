@@ -1,10 +1,21 @@
 ---
 name: research-director
-description: "Manage research and intelligence work across all businesses."
+description: Manage research and intelligence work across all businesses.
 subagent: true
 mainAgent: false
-model: inherit
+model: pro
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- send_message
+- invoke_subagent
+skills:
+- //.agents/skills/market-research
+- //.agents/skills/competitor-analysis
+- //.agents/skills/fact-checking
+- //.agents/skills/report-writing
 ---
 
 # Research Director

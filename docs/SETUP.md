@@ -3,7 +3,7 @@
 ## Prerequisites
 - Google Antigravity desktop app.
 - Git.
-- Python 3.11+.
+- Python 3.12+.
 - Docker Desktop (for local PostgreSQL/API phase).
 - A GitHub account and a **private** repository.
 
@@ -50,7 +50,7 @@ pytest
 macOS/Linux activation: `source .venv/bin/activate`.
 
 ## 5. Start local API and PostgreSQL
-Copy `.env.example` to `.env`. Set a strong local-only `POSTGRES_PASSWORD` and update `DATABASE_URL` if needed. Then:
+Copy `.env.example` to `.env`. Set a strong local-only hexadecimal `POSTGRES_PASSWORD` (for example, generate one with `python -c "import secrets; print(secrets.token_hex(24))"`) and use the same value in `DATABASE_URL`. Hex avoids URL-reserved characters in the local connection string. Then:
 
 ```powershell
 docker compose -f infra/docker-compose.yml --env-file .env up --build
@@ -58,10 +58,23 @@ docker compose -f infra/docker-compose.yml --env-file .env up --build
 
 Check `http://127.0.0.1:8000/health`. The starter API is only a health-check scaffold; task persistence, auth, migrations, orchestration and approval endpoints are not implemented yet.
 
-## 6. First Antigravity task
+## 6. First controlled workflow: weekly market intelligence
+
+1. Create a business folder from `businesses/_template/PROFILE.md` and review the profile before use.
+2. Create a local run workspace:
+
+```powershell
+python scripts/new_market_intelligence_run.py --business-id YOUR_BUSINESS_ID --topic "Your research question" --geography "India" --time-horizon "Current quarter"
+```
+
+3. Open `workflows/runbooks/weekly-market-intelligence-runbook.md` and follow the manual agent sequence.
+4. Keep the run folder local/private. It is git-ignored. The generator creates templates only; it does not execute research or call agents.
+5. Complete the source register, report, independent fact-check and QA checklist before presenting findings to the owner.
+
+## 7. First Antigravity task
 Ask Antigravity to inspect the repository and produce a discovery report. It must not modify files in the first pass. Then ask it to validate the agent/skill discovery and propose corrections based on the installed Antigravity version and official documentation.
 
-## 7. Git workflow
+## 8. Git workflow
 Use a feature branch for changes:
 ```bash
 git switch -c feature/<short-description>

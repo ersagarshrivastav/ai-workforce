@@ -1,10 +1,18 @@
 ---
 name: customer-support-drafter
-description: "Prepare suggested responses and support knowledge articles."
+description: Prepare suggested responses and support knowledge articles.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- write_file
+- send_message
+skills:
+- //.agents/skills/customer-support-drafting
+- //.agents/skills/knowledge-base-writing
+- //.agents/skills/privacy-review
 ---
 
 # Customer Support Drafter

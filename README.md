@@ -18,7 +18,7 @@ See [docs/SETUP.md](docs/SETUP.md), then [docs/IMPLEMENTATION-PLAN.md](docs/IMPL
 All external side effects are disabled by default. Publishing, sending messages, purchases, payments, production deployments, destructive operations, and changes to account/security settings require explicit approval and a separately enabled integration policy.
 
 ## Repository map
-- `.agents/`: Antigravity agents, skills, rules, hooks and MCP template.
+- `.agents/`: Antigravity agents, skills, rules, hooks and an empty MCP config plus reviewed example template.
 - `orchestration/`: runtime design, contracts and policy.
 - `workflows/`: workflow specifications.
 - `businesses/`: business-specific context templates.
@@ -27,3 +27,7 @@ All external side effects are disabled by default. Publishing, sending messages,
 - `infra/`: local Docker development stack.
 - `scripts/`: setup and validation helpers.
 - `docs/`: architecture, setup, security, deployment and operations.
+
+
+## First controlled workflow
+See `workflows/runbooks/weekly-market-intelligence-runbook.md`. It is manually invoked and read-only; the local run generator creates templates but does not execute research.

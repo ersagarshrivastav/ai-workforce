@@ -1,6 +1,8 @@
 ---
 name: competitor-analysis
-description: "Compare competitors using observable and sourced evidence."
+description: Compare competitors using observable and sourced evidence Use when mapping
+  competitors, comparing positioning, pricing, products, channels, or strategic strengths
+  and weaknesses.
 ---
 
 # Competitor Analysis

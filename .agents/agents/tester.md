@@ -1,10 +1,20 @@
 ---
 name: tester
-description: "Validate software behaviour against acceptance criteria."
+description: Validate software behaviour against acceptance criteria.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- write_file
+- edit_file
+- run_command
+- send_message
+skills:
+- //.agents/skills/testing
+- //.agents/skills/bug-triage
+- //.agents/skills/quality-review
 ---
 
 # Software Tester

@@ -1,6 +1,7 @@
 ---
 name: process-design
-description: "Map business processes and define repeatable SOPs."
+description: Map business processes and define repeatable SOPs Use when designing
+  repeatable operating procedures, roles, controls, and process handoffs.
 ---
 
 # Process Design

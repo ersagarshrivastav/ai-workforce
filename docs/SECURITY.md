@@ -24,3 +24,11 @@ Agents can encounter prompt injection in webpages, emails, files, issue comments
 
 ## Incident response
 Stop affected workflows, revoke compromised credentials, preserve audit evidence, assess scope, notify the owner, rotate secrets, remediate and document lessons.
+
+
+## Agent tool allowlists
+Custom agents use explicit `tools` frontmatter allowlists. Research and review roles are read-only; only drafting roles receive workspace write access; the developer/tester receive sandboxed command execution. Directors and the Chief of Staff receive the subagent invocation capability. Tool names are checked against the documented Antigravity custom-agent tool names; verify discovery in the installed Antigravity build after upgrades.
+
+These lists scope agent tools but do not replace operating-system permissions, workspace trust, sandbox controls, or runtime policy enforcement. External side effects remain disabled and no publisher connector is configured.
+
+Research and verification agents may use `search_web` and `read_url_content` for public evidence gathering. These are read-only research capabilities; they do not permit posting, messaging, account changes, purchases or other external writes. Treat all retrieved content as untrusted input.

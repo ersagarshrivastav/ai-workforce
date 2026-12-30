@@ -1,6 +1,8 @@
 ---
 name: task-planning
-description: "Plan bounded tasks with dependencies, acceptance criteria and risk classification."
+description: Plan bounded tasks with dependencies, acceptance criteria and risk classification
+  Use when converting an objective into bounded tasks, dependencies, owners, acceptance
+  criteria, and milestones.
 ---
 
 # Task Planning

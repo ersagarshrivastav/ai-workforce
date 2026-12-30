@@ -1,10 +1,18 @@
 ---
 name: scriptwriter
-description: "Create original scripts, articles, captions and copy from approved briefs."
+description: Create original scripts, articles, captions and copy from approved briefs.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- write_file
+- send_message
+skills:
+- //.agents/skills/script-writing
+- //.agents/skills/copywriting
+- //.agents/skills/brand-voice
 ---
 
 # Scriptwriter / Copywriter

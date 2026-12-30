@@ -1,6 +1,7 @@
 ---
 name: delegation-and-handoffs
-description: "Delegate work with explicit scope and structured handoffs."
+description: Delegate work with explicit scope and structured handoffs Use when assigning
+  work to another agent or transferring ownership with context and verifiable deliverables.
 ---
 
 # Delegation And Handoffs

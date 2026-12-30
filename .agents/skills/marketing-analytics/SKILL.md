@@ -1,6 +1,7 @@
 ---
 name: marketing-analytics
-description: "Analyse campaign and channel performance from authorised data."
+description: Analyse campaign and channel performance from authorised data Use when
+  analysing campaign performance, funnel metrics, attribution, and channel effectiveness.
 ---
 
 # Marketing Analytics

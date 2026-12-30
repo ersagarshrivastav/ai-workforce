@@ -1,10 +1,19 @@
 ---
 name: market-researcher
-description: "Produce structured, sourced market and customer research."
+description: Produce structured, sourced market and customer research.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- send_message
+skills:
+- //.agents/skills/market-research
+- //.agents/skills/source-evaluation
+- //.agents/skills/report-writing
 ---
 
 # Market Researcher

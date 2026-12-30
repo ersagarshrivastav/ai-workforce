@@ -1,6 +1,8 @@
 ---
 name: source-evaluation
-description: "Evaluate source authority, freshness, relevance and independence."
+description: Evaluate source authority, freshness, relevance and independence Use
+  when selecting, ranking, or auditing sources for reliability, authority, recency,
+  and bias.
 ---
 
 # Source Evaluation

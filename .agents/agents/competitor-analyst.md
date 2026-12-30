@@ -1,10 +1,19 @@
 ---
 name: competitor-analyst
-description: "Compare competitors, positioning, offers and observable market activity."
+description: Compare competitors, positioning, offers and observable market activity.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- send_message
+skills:
+- //.agents/skills/competitor-analysis
+- //.agents/skills/market-research
+- //.agents/skills/fact-checking
 ---
 
 # Competitor Analyst

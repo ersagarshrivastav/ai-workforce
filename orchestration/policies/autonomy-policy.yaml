@@ -1,4 +1,4 @@
-version: 1
+version: 2
 default_mode: mixed
 external_side_effects_enabled: false
 autonomous_allowed:
@@ -20,6 +20,7 @@ approval_required:
 approval_requirements:
   exact_payload: true
   exact_destination: true
+  payload_hash_algorithm: sha256
   expires: true
   invalidate_on_material_change: true
   audit_decision: true

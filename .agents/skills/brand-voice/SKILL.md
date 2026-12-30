@@ -1,6 +1,7 @@
 ---
 name: brand-voice
-description: "Apply a documented brand voice consistently."
+description: Apply a documented brand voice consistently Use when adapting drafts
+  to an approved brand personality, vocabulary, tone, and style guide.
 ---
 
 # Brand Voice

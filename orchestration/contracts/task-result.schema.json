@@ -2,13 +2,17 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "TaskResult",
   "type": "object",
+  "additionalProperties": false,
   "required": [
     "task_id",
     "status",
     "work_performed",
     "deliverables",
+    "evidence",
     "validation",
     "limitations",
+    "blockers",
+    "next_owner",
     "approval_required"
   ],
   "properties": {
@@ -46,6 +50,7 @@
           "check",
           "result"
         ],
+        "additionalProperties": false,
         "properties": {
           "check": {
             "type": "string"

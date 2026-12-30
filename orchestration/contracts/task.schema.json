@@ -2,21 +2,35 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "WorkforceTask",
   "type": "object",
+  "additionalProperties": false,
   "required": [
     "task_id",
+    "business_id",
     "title",
     "objective",
     "department",
+    "requested_by",
     "assigned_agent",
-    "status",
     "priority",
+    "status",
+    "inputs",
+    "deliverables",
     "acceptance_criteria",
-    "created_at"
+    "dependencies",
+    "risk_level",
+    "approval_required",
+    "idempotency_key",
+    "created_at",
+    "updated_at"
   ],
   "properties": {
     "task_id": {
       "type": "string",
       "pattern": "^[A-Z]{2,6}-[0-9]{4,}$"
+    },
+    "business_id": {
+      "type": "string",
+      "minLength": 1
     },
     "title": {
       "type": "string",
@@ -27,13 +41,16 @@
       "minLength": 1
     },
     "department": {
-      "type": "string"
-    },
-    "assigned_agent": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "requested_by": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
+    },
+    "assigned_agent": {
+      "type": "string",
+      "minLength": 1
     },
     "priority": {
       "enum": [
@@ -50,6 +67,7 @@
         "in_progress",
         "blocked",
         "in_review",
+        "needs_revision",
         "awaiting_approval",
         "approved",
         "rejected",
@@ -80,6 +98,7 @@
     },
     "acceptance_criteria": {
       "type": "array",
+      "minItems": 1,
       "items": {
         "type": "string",
         "minLength": 1
@@ -94,6 +113,10 @@
     "approval_required": {
       "type": "boolean"
     },
+    "idempotency_key": {
+      "type": "string",
+      "minLength": 1
+    },
     "deadline": {
       "type": [
         "string",
@@ -104,6 +127,13 @@
     "created_at": {
       "type": "string",
       "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "metadata": {
+      "type": "object"
     }
   }
 }

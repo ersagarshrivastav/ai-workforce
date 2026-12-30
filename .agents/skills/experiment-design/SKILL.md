@@ -1,6 +1,7 @@
 ---
 name: experiment-design
-description: "Design measurable, low-risk growth experiments."
+description: Design measurable, low-risk growth experiments Use when proposing measurable
+  growth experiments with hypotheses, metrics, cohorts, and stop criteria.
 ---
 
 # Experiment Design

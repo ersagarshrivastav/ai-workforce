@@ -1,6 +1,7 @@
 ---
 name: requirements-analysis
-description: "Turn business requests into testable requirements."
+description: Turn business requests into testable requirements Use when clarifying
+  a product, business, or engineering request into testable requirements and constraints.
 ---
 
 # Requirements Analysis

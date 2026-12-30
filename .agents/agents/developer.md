@@ -1,10 +1,20 @@
 ---
 name: developer
-description: "Implement scoped software tasks with tests and documentation."
+description: Implement scoped software tasks with tests and documentation.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- write_file
+- edit_file
+- run_command
+- send_message
+skills:
+- //.agents/skills/software-development
+- //.agents/skills/testing
+- //.agents/skills/code-review
 ---
 
 # Software Developer

@@ -2,14 +2,23 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "ApprovalRequest",
   "type": "object",
+  "additionalProperties": false,
   "required": [
     "approval_id",
     "task_id",
+    "business_id",
     "action_type",
+    "scope",
+    "exact_destination",
     "payload_hash",
-    "destination",
+    "payload_uri",
+    "reversibility",
+    "estimated_cost",
     "risk_level",
+    "requested_by",
+    "created_at",
     "expires_at",
+    "idempotency_key",
     "status"
   ],
   "properties": {
@@ -19,35 +28,88 @@
     "task_id": {
       "type": "string"
     },
+    "business_id": {
+      "type": "string"
+    },
     "action_type": {
       "enum": [
         "publish",
-        "send_message",
+        "send_external_message",
         "purchase",
         "payment",
-        "deploy",
-        "delete",
-        "account_change",
-        "data_share",
+        "production_deployment",
+        "destructive_data_change",
+        "account_or_security_change",
+        "share_personal_or_confidential_data_with_new_service",
         "other"
       ]
     },
-    "payload_hash": {
-      "type": "string"
+    "scope": {
+      "type": "string",
+      "minLength": 1
     },
-    "destination": {
-      "type": "string"
+    "exact_destination": {
+      "type": "string",
+      "minLength": 1
+    },
+    "payload_hash": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "payload_uri": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reversibility": {
+      "enum": [
+        "reversible",
+        "partially_reversible",
+        "irreversible",
+        "unknown"
+      ]
+    },
+    "estimated_cost": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
     },
     "risk_level": {
       "enum": [
+        "low",
         "medium",
         "high",
         "critical"
       ]
     },
+    "requested_by": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
     "expires_at": {
       "type": "string",
       "format": "date-time"
+    },
+    "decided_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "executed_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "idempotency_key": {
+      "type": "string"
     },
     "status": {
       "enum": [
@@ -67,6 +129,18 @@
       ]
     },
     "decision_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "revoked_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "provider_result_id": {
       "type": [
         "string",
         "null"

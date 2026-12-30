@@ -1,6 +1,8 @@
 ---
 name: ecommerce-research
-description: "Research e-commerce opportunities and operational trade-offs."
+description: Research e-commerce opportunities and operational trade-offs Use when
+  evaluating product/category opportunities, marketplaces, suppliers, fulfilment,
+  and unit economics.
 ---
 
 # Ecommerce Research

@@ -1,10 +1,20 @@
 ---
 name: content-director
-description: "Manage content strategy and production across approved channels and brands."
+description: Manage content strategy and production across approved channels and brands.
 subagent: true
 mainAgent: false
-model: inherit
+model: pro
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- send_message
+- invoke_subagent
+skills:
+- //.agents/skills/content-strategy
+- //.agents/skills/script-writing
+- //.agents/skills/copywriting
+- //.agents/skills/brand-voice
+- //.agents/skills/content-quality-review
 ---
 
 # Content Director

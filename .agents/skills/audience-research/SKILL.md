@@ -1,6 +1,8 @@
 ---
 name: audience-research
-description: "Describe target audiences using supplied or authorised evidence."
+description: Describe target audiences using supplied or authorised evidence Use when
+  understanding target audiences, jobs-to-be-done, needs, behaviours, and content
+  preferences.
 ---
 
 # Audience Research

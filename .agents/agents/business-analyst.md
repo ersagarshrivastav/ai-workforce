@@ -1,10 +1,20 @@
 ---
 name: business-analyst
-description: "Document business processes, requirements, risks and measurable outcomes."
+description: Document business processes, requirements, risks and measurable outcomes.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- write_file
+- send_message
+skills:
+- //.agents/skills/process-design
+- //.agents/skills/requirements-analysis
+- //.agents/skills/operational-reporting
 ---
 
 # Business Analyst

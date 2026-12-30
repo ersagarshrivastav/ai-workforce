@@ -1,10 +1,21 @@
 ---
 name: qa-director
-description: "Provide independent quality and risk review across departments."
+description: Provide independent quality and risk review across departments.
 subagent: true
 mainAgent: false
-model: inherit
+model: pro
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- send_message
+- invoke_subagent
+skills:
+- //.agents/skills/quality-review
+- //.agents/skills/fact-checking
+- //.agents/skills/security-review
+- //.agents/skills/testing
 ---
 
 # Quality Assurance Director

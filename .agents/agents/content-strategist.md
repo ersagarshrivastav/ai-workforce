@@ -1,10 +1,20 @@
 ---
 name: content-strategist
-description: "Turn business goals and audience insights into measurable content plans."
+description: Turn business goals and audience insights into measurable content plans.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- write_file
+- send_message
+skills:
+- //.agents/skills/content-strategy
+- //.agents/skills/audience-research
+- //.agents/skills/social-media
 ---
 
 # Content Strategist

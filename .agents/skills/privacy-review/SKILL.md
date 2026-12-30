@@ -1,6 +1,8 @@
 ---
 name: privacy-review
-description: "Check whether a task uses personal data appropriately."
+description: Check whether a task uses personal data appropriately Use when handling
+  personal or confidential data, selecting external services, or reviewing data minimisation
+  and sharing.
 ---
 
 # Privacy Review

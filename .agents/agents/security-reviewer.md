@@ -1,10 +1,19 @@
 ---
 name: security-reviewer
-description: "Review proposed changes and workflows for security and privacy risks."
+description: Review proposed changes and workflows for security and privacy risks.
 subagent: true
 mainAgent: false
-model: inherit
+model: pro
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- send_message
+skills:
+- //.agents/skills/security-review
+- //.agents/skills/privacy-review
+- //.agents/skills/code-review
 ---
 
 # Security Reviewer

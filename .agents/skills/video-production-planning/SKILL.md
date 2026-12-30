@@ -1,6 +1,7 @@
 ---
 name: video-production-planning
-description: "Prepare video production plans without claiming to render/edit media."
+description: Prepare video production plans without claiming to render/edit media
+  Use when planning video structure, scenes, assets, production steps, and post-production.
 ---
 
 # Video Production Planning

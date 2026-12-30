@@ -1,10 +1,19 @@
 ---
 name: marketing-director
-description: "Plan measurable, ethical growth and marketing operations."
+description: Plan measurable, ethical growth and marketing operations.
 subagent: true
 mainAgent: false
-model: inherit
+model: pro
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- send_message
+- invoke_subagent
+skills:
+- //.agents/skills/campaign-planning
+- //.agents/skills/social-media
+- //.agents/skills/email-drafting
+- //.agents/skills/marketing-analytics
 ---
 
 # Marketing Director

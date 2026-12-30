@@ -1,6 +1,8 @@
 ---
 name: security-review
-description: "Review architecture, code and integrations for security risks."
+description: Review architecture, code and integrations for security risks Use when
+  assessing code, architecture, dependencies, permissions, secrets, or deployment
+  risks.
 ---
 
 # Security Review

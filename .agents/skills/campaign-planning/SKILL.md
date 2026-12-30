@@ -1,6 +1,7 @@
 ---
 name: campaign-planning
-description: "Plan measurable marketing campaigns."
+description: Plan measurable marketing campaigns Use when planning a marketing campaign,
+  audience, channel mix, objectives, budget, and measurement.
 ---
 
 # Campaign Planning

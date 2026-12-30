@@ -1,6 +1,8 @@
 ---
 name: code-review
-description: "Review code changes for correctness, maintainability and regressions."
+description: Review code changes for correctness, maintainability and regressions
+  Use when independently reviewing a code diff for correctness, maintainability, security,
+  and test coverage.
 ---
 
 # Code Review

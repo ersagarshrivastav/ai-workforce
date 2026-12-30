@@ -1,10 +1,19 @@
 ---
 name: operations-director
-description: "Coordinate repeatable operations across the owner's businesses."
+description: Coordinate repeatable operations across the owner's businesses.
 subagent: true
 mainAgent: false
-model: inherit
+model: pro
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- send_message
+- invoke_subagent
+skills:
+- //.agents/skills/process-design
+- //.agents/skills/ecommerce-research
+- //.agents/skills/customer-support-drafting
+- //.agents/skills/operational-reporting
 ---
 
 # Business Operations Director

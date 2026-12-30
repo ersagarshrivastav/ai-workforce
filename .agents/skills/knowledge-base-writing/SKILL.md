@@ -1,6 +1,7 @@
 ---
 name: knowledge-base-writing
-description: "Create maintainable internal knowledge articles."
+description: Create maintainable internal knowledge articles Use when turning verified
+  product or process knowledge into maintainable support documentation.
 ---
 
 # Knowledge Base Writing

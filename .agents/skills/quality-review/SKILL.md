@@ -1,6 +1,8 @@
 ---
 name: quality-review
-description: "Independently review a deliverable against its acceptance criteria."
+description: Independently review a deliverable against its acceptance criteria Use
+  when independently reviewing a non-content deliverable against acceptance criteria
+  and evidence.
 ---
 
 # Quality Review

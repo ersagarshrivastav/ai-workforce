@@ -1,6 +1,7 @@
 ---
 name: creative-briefs
-description: "Turn approved content into production-ready visual briefs."
+description: Turn approved content into production-ready visual briefs Use when converting
+  content strategy into actionable visual, design, photography, or video briefs.
 ---
 
 # Creative Briefs

@@ -1,6 +1,7 @@
 ---
 name: report-writing
-description: "Create decision-ready reports with transparent evidence."
+description: Create decision-ready reports with transparent evidence Use when synthesising
+  verified findings into structured reports with sources, assumptions, and limitations.
 ---
 
 # Report Writing

@@ -1,10 +1,20 @@
 ---
 name: growth-analyst
-description: "Analyse approved channel and campaign metrics and recommend experiments."
+description: Analyse approved channel and campaign metrics and recommend experiments.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- write_file
+- send_message
+skills:
+- //.agents/skills/marketing-analytics
+- //.agents/skills/experiment-design
+- //.agents/skills/report-writing
 ---
 
 # Growth Analyst

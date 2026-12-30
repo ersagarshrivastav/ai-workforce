@@ -1,10 +1,18 @@
 ---
 name: fact-checker
-description: "Independently verify claims, numbers, citations and source quality."
+description: Independently verify claims, numbers, citations and source quality.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- send_message
+skills:
+- //.agents/skills/fact-checking
+- //.agents/skills/source-evaluation
 ---
 
 # Fact Checker

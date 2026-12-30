@@ -1,13 +1,3 @@
 {
-  "mcpServers": {
-    "_example_read_only_docs": {
-      "disabled": true,
-      "command": "npx",
-      "args": [
-        "-y",
-        "REPLACE_WITH_A_VERIFIED_MCP_SERVER_PACKAGE"
-      ],
-      "env": {}
-    }
-  }
+  "mcpServers": {}
 }

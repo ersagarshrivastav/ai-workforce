@@ -1,22 +1,30 @@
-version: 1
+version: 2
 defaults:
   allow_unknown_tools: false
   allow_shell: false
   allow_network_egress: false
   allow_write_access: false
 profiles:
+  orchestrator:
+    filesystem: workspace_only
+    external_write: denied
+    allowed_tools: [read_file, search_web, read_url_content, write_file, send_message, invoke_subagent]
   research_read_only:
     filesystem: read_only
     browser: allowed
     external_write: denied
+    allowed_tools: [read_file, search_web, read_url_content, send_message]
   content_drafting:
     filesystem: workspace_only
     external_write: denied
+    allowed_tools: [read_file, search_web, read_url_content, write_file, send_message]
   software_sandbox:
     filesystem: isolated_worktree
     shell: allowlisted_only
     production_access: denied
+    allowed_tools: [read_file, search_web, read_url_content, write_file, edit_file, run_command, send_message]
   publisher:
     enabled: false
     requires_approval_token: true
     exact_payload_match: true
+    allowed_tools: []

@@ -1,6 +1,8 @@
 ---
 name: social-media
-description: "Prepare platform-specific social content and calendars."
+description: Prepare platform-specific social content and calendars Use when preparing
+  channel-specific social content calendars, formats, publishing briefs, and engagement
+  plans.
 ---
 
 # Social Media

@@ -1,6 +1,7 @@
 ---
 name: operational-reporting
-description: "Produce concise operational status and exception reports."
+description: Produce concise operational status and exception reports Use when producing
+  task status, blockers, portfolio summaries, operational metrics, or owner updates.
 ---
 
 # Operational Reporting

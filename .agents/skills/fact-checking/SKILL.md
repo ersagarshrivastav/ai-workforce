@@ -1,6 +1,8 @@
 ---
 name: fact-checking
-description: "Verify claims and numerical statements against reliable evidence."
+description: Verify claims and numerical statements against reliable evidence Use
+  when verifying material factual claims, statistics, quotes, dates, calculations,
+  or evidence in a draft.
 ---
 
 # Fact Checking

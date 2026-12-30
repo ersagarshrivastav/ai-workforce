@@ -1,6 +1,7 @@
 ---
 name: testing
-description: "Validate behaviour against explicit acceptance criteria."
+description: Validate behaviour against explicit acceptance criteria Use when defining
+  and executing automated or manual tests and reporting reproducible results.
 ---
 
 # Testing

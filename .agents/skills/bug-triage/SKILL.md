@@ -1,6 +1,7 @@
 ---
 name: bug-triage
-description: "Classify and prioritise software defects."
+description: Classify and prioritise software defects Use when diagnosing, prioritising,
+  reproducing, and routing software defects.
 ---
 
 # Bug Triage

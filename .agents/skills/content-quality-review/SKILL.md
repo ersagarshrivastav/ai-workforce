@@ -1,6 +1,8 @@
 ---
 name: content-quality-review
-description: "Review content for accuracy, originality, clarity and platform fit."
+description: Review content for accuracy, originality, clarity and platform fit Use
+  when reviewing content for factual accuracy, brand voice, originality, platform
+  fit, and rights.
 ---
 
 # Content Quality Review

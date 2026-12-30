@@ -1,10 +1,18 @@
 ---
 name: creative-producer
-description: "Prepare production briefs and coordinate visual asset creation."
+description: Prepare production briefs and coordinate visual asset creation.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- write_file
+- send_message
+skills:
+- //.agents/skills/creative-briefs
+- //.agents/skills/video-production-planning
+- //.agents/skills/brand-voice
 ---
 
 # Creative Producer

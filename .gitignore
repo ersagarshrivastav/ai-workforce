@@ -1,10 +1,14 @@
-# Secrets
+# Secrets and credentials
 .env
 .env.*
 !.env.example
+.envrc
 secrets/
 *.pem
 *.key
+*.p12
+*.pfx
+*.jks
 credentials.json
 service-account*.json
 token*.json
@@ -19,13 +23,19 @@ __pycache__/
 .coverage
 htmlcov/
 
-# Runtime data
-data/
-runtime/
-logs/
-tmp/
-cache/
+# Runtime state and private business artefacts
+/data/
+/runtime/
+/logs/
+/tmp/
+/cache/
 *.log
+/tasks/**/*
+!/tasks/**/.gitkeep
+/approvals/**/*
+!/approvals/**/.gitkeep
+/reports/**/*
+!/reports/**/.gitkeep
 
 # IDE / OS
 .vscode/

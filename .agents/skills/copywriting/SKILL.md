@@ -1,6 +1,7 @@
 ---
 name: copywriting
-description: "Draft clear and persuasive copy without misleading claims."
+description: Draft clear and persuasive copy without misleading claims Use when creating
+  persuasive headlines, captions, landing-page copy, calls to action, and variants.
 ---
 
 # Copywriting

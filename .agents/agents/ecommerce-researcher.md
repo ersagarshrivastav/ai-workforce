@@ -1,10 +1,19 @@
 ---
 name: ecommerce-researcher
-description: "Research products, marketplaces, customer needs and operational options."
+description: Research products, marketplaces, customer needs and operational options.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- send_message
+skills:
+- //.agents/skills/ecommerce-research
+- //.agents/skills/market-research
+- //.agents/skills/competitor-analysis
 ---
 
 # E-commerce Researcher

@@ -1,6 +1,8 @@
 ---
 name: approval-management
-description: "Prepare specific, auditable approval requests for consequential actions."
+description: Prepare specific, auditable approval requests for consequential actions
+  Use when an action requires human approval, exact-payload review, expiry, revocation,
+  or audit evidence.
 ---
 
 # Approval Management

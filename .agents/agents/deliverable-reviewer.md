@@ -1,10 +1,17 @@
 ---
 name: deliverable-reviewer
-description: "Independently assess non-code deliverables against the task brief."
+description: Independently assess non-code deliverables against the task brief.
 subagent: true
 mainAgent: false
-model: inherit
+model: pro
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- send_message
+skills:
+- //.agents/skills/quality-review
+- //.agents/skills/fact-checking
+- //.agents/skills/report-writing
 ---
 
 # Deliverable Reviewer

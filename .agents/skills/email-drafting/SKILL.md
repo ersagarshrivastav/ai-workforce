@@ -1,6 +1,7 @@
 ---
 name: email-drafting
-description: "Draft compliant, relevant email communications."
+description: Draft compliant, relevant email communications Use when drafting individual
+  business emails or outreach messages; never send without owner approval.
 ---
 
 # Email Drafting

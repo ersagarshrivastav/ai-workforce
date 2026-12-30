@@ -1,6 +1,7 @@
 ---
 name: market-research
-description: "Conduct evidence-based market research."
+description: Conduct evidence-based market research Use when sizing a market, researching
+  a category, validating customer demand, or producing a sourced market brief.
 ---
 
 # Market Research

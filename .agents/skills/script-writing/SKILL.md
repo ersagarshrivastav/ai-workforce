@@ -1,6 +1,8 @@
 ---
 name: script-writing
-description: "Write original, platform-appropriate scripts from an approved brief."
+description: Write original, platform-appropriate scripts from an approved brief Use
+  when writing structured video, audio, or presentation scripts from an approved brief
+  and evidence.
 ---
 
 # Script Writing

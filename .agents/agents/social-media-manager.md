@@ -1,10 +1,18 @@
 ---
 name: social-media-manager
-description: "Prepare channel calendars and platform-specific content packages."
+description: Prepare channel calendars and platform-specific content packages.
 subagent: true
 mainAgent: false
-model: inherit
+model: flash
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- write_file
+- send_message
+skills:
+- //.agents/skills/social-media
+- //.agents/skills/content-strategy
+- //.agents/skills/content-quality-review
 ---
 
 # Social Media Manager

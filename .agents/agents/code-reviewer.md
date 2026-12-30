@@ -1,10 +1,19 @@
 ---
 name: code-reviewer
-description: "Review code for correctness, security, maintainability and regressions."
+description: Review code for correctness, security, maintainability and regressions.
 subagent: true
 mainAgent: false
-model: inherit
+model: pro
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- read_url_content
+- search_web
+- send_message
+skills:
+- //.agents/skills/code-review
+- //.agents/skills/security-review
+- //.agents/skills/testing
 ---
 
 # Code Reviewer

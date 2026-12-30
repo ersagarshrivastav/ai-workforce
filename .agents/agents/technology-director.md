@@ -1,10 +1,20 @@
 ---
 name: technology-director
-description: "Manage software engineering projects and technical delivery."
+description: Manage software engineering projects and technical delivery.
 subagent: true
 mainAgent: false
-model: inherit
+model: pro
 commandExecutionPolicy: sandbox
+tools:
+- read_file
+- send_message
+- invoke_subagent
+skills:
+- //.agents/skills/software-architecture
+- //.agents/skills/software-development
+- //.agents/skills/testing
+- //.agents/skills/code-review
+- //.agents/skills/security-review
 ---
 
 # Technology Director / CTO

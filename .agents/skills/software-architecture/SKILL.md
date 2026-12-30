@@ -1,6 +1,8 @@
 ---
 name: software-architecture
-description: "Design maintainable software architecture for scoped requirements."
+description: Design maintainable software architecture for scoped requirements Use
+  when designing services, APIs, data flows, scalability, reliability, and technical
+  trade-offs.
 ---
 
 # Software Architecture

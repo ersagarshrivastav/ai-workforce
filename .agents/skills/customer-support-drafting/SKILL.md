@@ -1,6 +1,8 @@
 ---
 name: customer-support-drafting
-description: "Prepare draft support responses from approved policies."
+description: Prepare draft support responses from approved policies Use when drafting
+  customer-support responses from approved policy and case facts; do not issue refunds
+  or account changes.
 ---
 
 # Customer Support Drafting
